@@ -57,7 +57,7 @@ header{position:sticky;top:0;z-index:60;background:rgba(6,6,6,.9);backdrop-filte
 /* hero: headline first, then live signals, actions and proof */
 .hero{border-bottom:1px solid var(--line);background:var(--bg)}
 .hero-inner{padding-top:clamp(56px,7vw,92px);padding-bottom:clamp(40px,5vw,60px);text-align:center}
-.hero h1{font-size:clamp(42px,6vw,80px);max-width:980px;margin:20px auto 0;text-shadow:0 2px 24px rgba(255,122,26,.14),0 1px 0 rgba(255,255,255,.06)}
+.hero h1{font-size:clamp(17px,4.35vw,64px);max-width:none;margin:20px auto 0;white-space:nowrap;font-weight:700;letter-spacing:-.045em;text-shadow:0 2px 24px rgba(255,122,26,.14),0 1px 0 rgba(255,255,255,.06)}
 .hero-sub{color:var(--muted);font-size:clamp(17px,1.7vw,20px);line-height:1.62;max-width:680px;margin:24px auto 0}
 .hero .cta-row{justify-content:center}
 .hero .proof-line{justify-content:center;border-top:0;padding-top:0}
