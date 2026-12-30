@@ -35,22 +35,22 @@ menuBtn.addEventListener("click", function(){
   menuBtn.textContent = open ? "Close ✕" : "Menu ☰";
 });
 var titles={
-  home:"Distribution Desk — Buyers, product signups & new markets",
-  signups:"Product Signups — Distribution Desk",
-  "b2b-growth":"B2B Buyers & New Markets — Distribution Desk",
-  "ai-solutions":"AI Solutions — Distribution Desk",
-  how:"How it works — Distribution Desk",
-  portfolio:"Portfolio — Distribution Desk",
-  signals:"Live Signals — Distribution Desk",
-  "after-signup":"What You Get After You Sign Up — Distribution Desk",
-  roi:"ROI Calculator — Distribution Desk",
-  pricing:"Pricing — Distribution Desk",
-  fit:"Fit check — Distribution Desk",
-  commission:"Why not commission — Distribution Desk",
-  faq:"FAQ — Distribution Desk",
-  apply:"Apply — Distribution Desk",
-  terms:"Terms — Distribution Desk",
-  privacy:"Privacy — Distribution Desk"
+  home:"Distribution Desk: Buyers, product signups & new markets",
+  signups:"Product Signups | Distribution Desk",
+  "b2b-growth":"B2B Buyers & New Markets | Distribution Desk",
+  "ai-solutions":"AI Solutions | Distribution Desk",
+  how:"How it works | Distribution Desk",
+  portfolio:"Portfolio | Distribution Desk",
+  signals:"Live Signals | Distribution Desk",
+  "after-signup":"What You Get After You Sign Up | Distribution Desk",
+  roi:"ROI Calculator | Distribution Desk",
+  pricing:"Pricing | Distribution Desk",
+  fit:"Fit check | Distribution Desk",
+  commission:"Why not commission | Distribution Desk",
+  faq:"FAQ | Distribution Desk",
+  apply:"Apply | Distribution Desk",
+  terms:"Terms | Distribution Desk",
+  privacy:"Privacy | Distribution Desk"
 };
 /* ---- back / forward: every history entry remembers where you left it,
    so Back (phone or browser) returns to the exact spot on the homepage
@@ -105,15 +105,15 @@ function show(name, push, entry){
     a.classList.toggle("on", on);
     if(on) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current");
   });
-  document.title = titles[route] || (view==="signal" ? "Live Signal — Distribution Desk" : titles.home);
+  document.title = titles[route] || (view==="signal" ? "Live Signal | Distribution Desk" : titles.home);
   document.querySelectorAll("video").forEach(function(v){ v.pause(); });
   closeMenu();
   closeDropdowns(true);
   var hashName = (view==="signal" || view==="case") ? name : route;
   if(push !== false){
     /* a fresh navigation: remember exactly where this page was left,
-       then open the new page at its top. Always a new history entry —
-       even re-tapping the current page — so Back returns to the spot
+       then open the new page at its top. Always a new history entry ,
+       even re-tapping the current page, so Back returns to the spot
        you tapped from instead of leaving the site. */
     saveScroll(true);
     var fresh = {id:++navSeq, name:hashName, scrollY:0};
@@ -145,7 +145,7 @@ document.querySelectorAll("[data-route]").forEach(function(a){
     var target = a.getAttribute("data-route");
     /* "← Home" / "← All live signals" / "← Portfolio": when that is the
        page you just came from, go Back for real, so you land exactly
-       where you left it — not at its top */
+       where you left it, not at its top */
     if(a.classList.contains("back") && navIndex > 0 && navStack[navIndex-1].name === target){
       history.back();
       return;
@@ -209,104 +209,104 @@ window.addEventListener("hashchange", function(){
 
 
 /* ---- live signals: fresh snapshot checked 29 Dec 2026, nothing older than 25 days, source on every signal.
-   Person-to-reach details are deliberately NOT in this page — paying clients get them after they sign up. ---- */
+   Person-to-reach details are deliberately NOT in this page, paying clients get them after they sign up. ---- */
 var SIGNAL_AS_OF="29 Dec 2026";
 var SIGNALS=[
  {slug:"flexmobile-nigeria-launch",company:"FlexMobile",type:"Launch",date:"23 Dec 2026",ageDays:6,
   products:["Apps","FinTech","New Market Entry"],needs:"Subscribers, and wallet, e-commerce and micro-insurance partners inside one SIM-based platform.",
-  signal:"Hazon Holding unveiled FlexMobile in Lagos on 23 December — a new Nigerian telecoms brand bundling voice and data with a wallet, FlexDeals e-commerce through partner stores, and micro-insurance.",
-  fit:["<b>A new network starts at zero subscribers</b> — every user, partner store and wallet balance has to be won from incumbents.",
-       "<b>The bundle needs partners to be real</b> — e-commerce, insurance and banking services are delivered through other companies.",
-       "<b>Young Nigerians are the stated target</b> — distribution that reaches them cheaply is the whole game."],
+  signal:"Hazon Holding unveiled FlexMobile in Lagos on 23 December, a new Nigerian telecoms brand bundling voice and data with a wallet, FlexDeals e-commerce through partner stores, and micro-insurance.",
+  fit:["<b>A new network starts at zero subscribers</b>, every user, partner store and wallet balance has to be won from incumbents.",
+       "<b>The bundle needs partners to be real</b>, e-commerce, insurance and banking services are delivered through other companies.",
+       "<b>Young Nigerians are the stated target</b>, distribution that reaches them cheaply is the whole game."],
   fitFor:"App and wallet builders, e-commerce and insurance partners, and anyone who can bring subscribers or plug a service into the platform.",
   source:"Nigeria Communications Week",url:"https://nigeriacommunicationsweek.com.ng/flexmobile-launches-in-nigeria-unveils-digital-ecosystem-combining-telecoms-banking-e-commerce"},
- {slug:"cbn-payment-data-deadline",company:"Nigerian banks & fintechs — CBN deadline",type:"Deadline",date:"22 Dec 2026",ageDays:7,
-  products:["FinTech","SaaS","API"],needs:"Local data hosting, compliance, fraud and payments tools — before the 1 January 2027 deadline.",
+ {slug:"cbn-payment-data-deadline",company:"Nigerian banks & fintechs, CBN deadline",type:"Deadline",date:"22 Dec 2026",ageDays:7,
+  products:["FinTech","SaaS","API"],needs:"Local data hosting, compliance, fraud and payments tools, before the 1 January 2027 deadline.",
   signal:"Regulators inspected Lagos data centres on 22 December and held the 1 January 2027 deadline for keeping Nigerian payment data inside the country. No blanket extension.",
-  fit:["<b>A hard deadline, days away</b> — 1 January 2027, with no blanket extension, so decisions cannot wait for next quarter.",
-       "<b>The scope is wider than most teams think</b> — backups, logs and fraud data are in scope, not just core payment systems.",
-       "<b>Budget follows deadlines</b> — compliance work that was “later” becomes urgent, approved spend."],
-  fitFor:"Compliance, data, fraud and payments-infrastructure SaaS and APIs selling to Nigerian banks and fintechs — anyone who can close a readiness gap fast.",
+  fit:["<b>A hard deadline, days away</b>, 1 January 2027, with no blanket extension, so decisions cannot wait for next quarter.",
+       "<b>The scope is wider than most teams think</b>, backups, logs and fraud data are in scope, not just core payment systems.",
+       "<b>Budget follows deadlines</b>, compliance work that was “later” becomes urgent, approved spend."],
+  fitFor:"Compliance, data, fraud and payments-infrastructure SaaS and APIs selling to Nigerian banks and fintechs, anyone who can close a readiness gap fast.",
   source:"CIO Africa",url:"https://cioafrica.co/nigerias-payment-data-deadline-lagos-isnt-enough/"},
  {slug:"proshare-askproshare-daas",company:"Proshare",type:"Product",date:"21 Dec 2026",ageDays:8,
   products:["SaaS","API"],needs:"Enterprise customers and data partners for a Data-as-a-Service product planned for 2027.",
-  signal:"Launched Proshare Lite and AskProshare, an AI service over its 20-year Nigerian market archive, on 21 December — and said an enterprise Data-as-a-Service offering follows in 2027.",
-  fit:["<b>A 2027 enterprise product is being built now</b> — design partners and first customers are chosen before launch, not after.",
-       "<b>Twenty years of market data is the asset</b> — banks, brokers and fintechs are the natural buyers of that feed.",
-       "<b>New platform, new users</b> — Lite and AskProshare need subscribers to prove the next chapter."],
+  signal:"Launched Proshare Lite and AskProshare, an AI service over its 20-year Nigerian market archive, on 21 December, and said an enterprise Data-as-a-Service offering follows in 2027.",
+  fit:["<b>A 2027 enterprise product is being built now</b>, design partners and first customers are chosen before launch, not after.",
+       "<b>Twenty years of market data is the asset</b>, banks, brokers and fintechs are the natural buyers of that feed.",
+       "<b>New platform, new users</b>, Lite and AskProshare need subscribers to prove the next chapter."],
   fitFor:"Data, API and research-tool builders, and B2B sellers who can put Proshare data in front of banks, brokers and fintech teams.",
   source:"Silicon Africa",url:"https://siliconafrica.org/askproshare-ai-proshare-20-years/"},
  {slug:"bokra-nigeria-entry",company:"Bokra",type:"Expansion",date:"16 Dec 2026",ageDays:13,
   products:["FinTech","SaaS","API","New Market Entry"],needs:"Nigeria launch partners: KYC, payments, onboarding and first users for a first-half 2027 launch.",
   signal:"Egyptian Sharia-compliant savings fintech raised $7.4m pre-Series A and named Nigeria its first market outside Egypt, targeting a first-half 2027 launch subject to approvals.",
-  fit:["<b>Nigeria is named, funded and first</b> — this is a decided market entry, not a maybe.",
-       "<b>Launch partners are chosen before launch</b> — first users, local trust and distribution are lined up in the months before day one.",
-       "<b>Fresh capital means hiring and buying</b> — a $7.4m raise has to turn into users in a new market."],
-  fitFor:"Growth, partnerships, onboarding, KYC and payments partners who can help a new entrant win its first Nigerian users — and Nigerian products that want a partner entering the market.",
+  fit:["<b>Nigeria is named, funded and first</b>, this is a decided market entry, not a maybe.",
+       "<b>Launch partners are chosen before launch</b>, first users, local trust and distribution are lined up in the months before day one.",
+       "<b>Fresh capital means hiring and buying</b>, a $7.4m raise has to turn into users in a new market."],
+  fitFor:"Growth, partnerships, onboarding, KYC and payments partners who can help a new entrant win its first Nigerian users, and Nigerian products that want a partner entering the market.",
   source:"TechCabal",url:"https://techcabal.com/2026/12/16/bokra-raises-7-4-million-eyes-nigeria/"},
  {slug:"airtel-money-terrapay-xend",company:"Airtel Money × TerraPay",type:"Expansion",date:"16 Dec 2026",ageDays:13,
-  products:["API","FinTech","New Market Entry"],needs:"Wallet, bank-app and merchant integrations across six markets and 30 corridors — with more markets planned.",
+  products:["API","FinTech","New Market Entry"],needs:"Wallet, bank-app and merchant integrations across six markets and 30 corridors, with more markets planned.",
   signal:"Launched cross-border mobile-money transfers across Uganda, Tanzania, Malawi, Zambia, Rwanda and Kenya on 16 December through TerraPay's Xend wallet-interoperability network, one integration for routing, clearing, settlement and compliance.",
-  fit:["<b>One integration, 30 corridors</b> — wallets, bank apps and merchants that connect once can reach six markets.",
-       "<b>Expansion is stated, not rumoured</b> — Xend is designed to extend into more African markets, so early partners ride the rollout.",
-       "<b>Corridors need volume</b> — remittance, payroll and merchant flows are what make interoperability pay."],
+  fit:["<b>One integration, 30 corridors</b>, wallets, bank apps and merchants that connect once can reach six markets.",
+       "<b>Expansion is stated, not rumoured</b>, Xend is designed to extend into more African markets, so early partners ride the rollout.",
+       "<b>Corridors need volume</b>, remittance, payroll and merchant flows are what make interoperability pay."],
   fitFor:"API and payments builders, remittance and payroll platforms, and wallet or merchant apps that want cross-border reach without building it corridor by corridor.",
   source:"TerraPay",url:"https://www.terrapay.com/media/airtelmoney-terrapay-xend-cross-border-payments-africa/"},
  {slug:"kuda-abuja-lending",company:"Kuda",type:"Expansion",date:"15 Dec 2026",ageDays:14,
   products:["FinTech","SaaS","Apps"],needs:"Abuja salary and business accounts to fund lending, plus payroll and employer channels.",
-  signal:"Opened its Abuja office — its second physical location after Lagos — and said lending should become its biggest revenue driver as it targets group profitability in 2027.",
-  fit:["<b>A new city means new relationships</b> — employers, businesses and partners in Abuja are being won now.",
-       "<b>Lending needs income domiciled with Kuda</b> — salary and business inflows are the raw material for its biggest revenue bet.",
-       "<b>Profitability target for 2027</b> — growth that lowers cost to serve gets attention this year, not someday."],
+  signal:"Opened its Abuja office, its second physical location after Lagos, and said lending should become its biggest revenue driver as it targets group profitability in 2027.",
+  fit:["<b>A new city means new relationships</b>, employers, businesses and partners in Abuja are being won now.",
+       "<b>Lending needs income domiciled with Kuda</b>, salary and business inflows are the raw material for its biggest revenue bet.",
+       "<b>Profitability target for 2027</b>, growth that lowers cost to serve gets attention this year, not someday."],
   fitFor:"Payroll, employer-benefits, business-banking and lending-adjacent products, plus anyone selling distribution into Abuja employers and SMEs.",
   source:"StartupNews Africa",url:"https://startupnews.africa/2026/12/20/kuda-abuja-office-lending-2027-profitability/"},
  {slug:"carrefour-nigeria-entry",company:"Carrefour Nigeria",type:"Expansion",date:"15 Dec 2026",ageDays:14,
   products:["New Market Entry","SaaS"],needs:"Suppliers and retail systems for 10–15 more stores across Abuja, Lagos, Port Harcourt and Benin City in 18 months.",
-  signal:"Opened its first Nigerian hypermarket in Abuja on 15 December through franchise partner HyperCity — Nigeria is its 17th African market — with four Port Harcourt stores being rebranded and 10–15 more outlets planned within 18 months.",
-  fit:["<b>Entry is decided and funded</b> — first store open, rebrands under way, rollout cities named.",
-       "<b>15,000 products need local supply</b> — Nigerian suppliers and distributors are being lined up store by store.",
-       "<b>New stores need systems</b> — inventory, POS, logistics and supplier tools scale with every opening."],
+  signal:"Opened its first Nigerian hypermarket in Abuja on 15 December through franchise partner HyperCity, Nigeria is its 17th African market, with four Port Harcourt stores being rebranded and 10–15 more outlets planned within 18 months.",
+  fit:["<b>Entry is decided and funded</b>, first store open, rebrands under way, rollout cities named.",
+       "<b>15,000 products need local supply</b>, Nigerian suppliers and distributors are being lined up store by store.",
+       "<b>New stores need systems</b>, inventory, POS, logistics and supplier tools scale with every opening."],
   fitFor:"Retail and inventory SaaS, logistics and supplier businesses, and local brands that want shelf space in a growing national chain.",
   source:"Retail EMEA",url:"https://retailemea.com/news/carrefour-enters-nigeria-with-first-hypermarket-as-retail-expansion-gains-momentum/"},
  {slug:"grey-paycheck",company:"Grey",type:"Product",date:"15 Dec 2026",ageDays:14,
   products:["FinTech","Apps"],needs:"Professionals paid in USD, GBP and EUR, and remote-employer channels that bring whole teams.",
   signal:"Its Paycheck salary account for professionals paid in USD, GBP and EUR processed $1m in its first month after launching on 28 October 2026.",
-  fit:["<b>Early traction is proven</b> — $1m processed in month one means the product works; now it needs distribution.",
-       "<b>Retention is the next fight</b> — keeping the full salary in-app every payday is worth more than one-off signups.",
-       "<b>Remote employers are the channel</b> — one employer relationship can bring a whole team of salary earners."],
+  fit:["<b>Early traction is proven</b>, $1m processed in month one means the product works; now it needs distribution.",
+       "<b>Retention is the next fight</b>, keeping the full salary in-app every payday is worth more than one-off signups.",
+       "<b>Remote employers are the channel</b>, one employer relationship can bring a whole team of salary earners."],
   fitFor:"Remote-work, payroll, HR and creator-economy products, and partners who reach Nigerians earning in USD, GBP and EUR.",
   source:"TechCabal",url:"https://techcabal.com/2026/12/15/greys-paycheck-hits-1-million/"},
  {slug:"scholagrid-50m-grant",company:"ScholaGrid",type:"Funding",date:"13 Dec 2026",ageDays:16,
-  products:["SaaS"],needs:"Secondary schools to onboard — grant-funded expansion to more than 150 schools nationwide.",
+  products:["SaaS"],needs:"Secondary schools to onboard, grant-funded expansion to more than 150 schools nationwide.",
   signal:"Won ₦50 million in equity-free federal Student Venture Capital Grant funding, announced 13 December, to scale its cloud school-management platform to more than 150 Nigerian secondary schools.",
-  fit:["<b>Grant money comes with a target</b> — 150+ schools is the stated goal, so school acquisition is the job now.",
-       "<b>Equity-free funding must show reach</b> — infrastructure, compliance and expansion are what the money is for.",
-       "<b>Schools buy in terms, not quarters</b> — the next intake window decides the year."],
+  fit:["<b>Grant money comes with a target</b>, 150+ schools is the stated goal, so school acquisition is the job now.",
+       "<b>Equity-free funding must show reach</b>, infrastructure, compliance and expansion are what the money is for.",
+       "<b>Schools buy in terms, not quarters</b>, the next intake window decides the year."],
   fitFor:"Edtech and SaaS sellers who reach school owners and administrators, plus payments and parent-communication tools schools can add.",
   source:"Naija Torch",url:"https://naijatorch.com/article/scholagrid-ezika-prince-50-million-naira-student-venture-capital-grant-december-2026"},
  {slug:"credlock-grant-banks",company:"Credlock",type:"Funding",date:"11 Dec 2026",ageDays:18,
   products:["FinTech","SaaS","API"],needs:"Bank integrations finished, and lenders and retailers to distribute device-backed credit.",
   signal:"Received a €100,000 develoPPP Ventures grant, run by GIZ in Nigeria, to expand device-backed credit, and says it is advancing integrations with two tier-one Nigerian banks.",
-  fit:["<b>Grant money must be deployed</b> — a €100,000 expansion grant comes with milestones and reporting.",
-       "<b>Bank integrations are in motion</b> — two tier-one banks means lender and partner onboarding is the bottleneck now.",
-       "<b>Device credit needs distribution</b> — retailers and lenders who can offer it without building the infrastructure."],
+  fit:["<b>Grant money must be deployed</b>, a €100,000 expansion grant comes with milestones and reporting.",
+       "<b>Bank integrations are in motion</b>, two tier-one banks means lender and partner onboarding is the bottleneck now.",
+       "<b>Device credit needs distribution</b>, retailers and lenders who can offer it without building the infrastructure."],
   fitFor:"Lenders, retailers, device sellers and credit-infrastructure partners who want device-backed credit in their offer.",
   source:"Tech Across Africa",url:"https://techacrossafrica.com/2026/12/11/credlock-receives-100-000-to-expand-device-backed-lending-in-nigeria/"},
  {slug:"credit-direct-new-app",company:"Credit Direct",type:"Product",date:"9 Dec 2026",ageDays:20,
-  products:["Apps","FinTech","API"],needs:"App users who borrow, pay and invest — and merchant partners for embedded credit in their payment flows.",
+  products:["Apps","FinTech","API"],needs:"App users who borrow, pay and invest, and merchant partners for embedded credit in their payment flows.",
   signal:"Launched its rebuilt mobile app on 9 December, putting lending, everyday payments and investments behind CLARA, its AI assistant, as it pushes embedded credit into partner supply chains and payment flows.",
-  fit:["<b>A rebuilt app needs active users, not downloads</b> — wallet balances and investment plans are the new revenue lines.",
-       "<b>Embedded credit needs merchants</b> — credit inside a partner's checkout or supply chain is the stated strategy.",
-       "<b>Nearly 20 years of lending trust</b> — salary earners already know the name; the app has to convert them."],
+  fit:["<b>A rebuilt app needs active users, not downloads</b>, wallet balances and investment plans are the new revenue lines.",
+       "<b>Embedded credit needs merchants</b>, credit inside a partner's checkout or supply chain is the stated strategy.",
+       "<b>Nearly 20 years of lending trust</b>, salary earners already know the name; the app has to convert them."],
   fitFor:"App-growth and merchant-acquisition partners, and platforms whose checkout or supply chain could carry embedded credit.",
   source:"TechCabal",url:"https://techcabal.com/2026/12/09/credit-direct-bets-on-ai-assisted-investing-with-the-launch-of-new-mobile-app/"},
  {slug:"shekel-mobility-40m",company:"Shekel Mobility",type:"Funding",date:"7 Dec 2026",ageDays:22,
   products:["FinTech","SaaS","New Market Entry"],needs:"Qualified car dealers in Nigeria and Kenya to draw down $40m of inventory credit.",
-  signal:"Announced $40m in financing facilities — $20m forward-flow from SixPoint Capital plus $20m from regional lenders — to expand inventory credit for car dealers in Nigeria and Kenya.",
-  fit:["<b>Capital is committed, dealers are not yet</b> — $40m of facilities only earns when qualified dealers draw it down.",
-       "<b>Two markets at once</b> — Nigeria and Kenya expansion means dealer acquisition is running in parallel.",
-       "<b>Activation beats signups</b> — credit lines that sit unused help nobody; onboarding speed matters."],
-  fitFor:"Dealer networks, auto-marketplaces, inventory and credit tools — anyone who can bring qualified dealerships or help activate them.",
+  signal:"Announced $40m in financing facilities, $20m forward-flow from SixPoint Capital plus $20m from regional lenders, to expand inventory credit for car dealers in Nigeria and Kenya.",
+  fit:["<b>Capital is committed, dealers are not yet</b>, $40m of facilities only earns when qualified dealers draw it down.",
+       "<b>Two markets at once</b>, Nigeria and Kenya expansion means dealer acquisition is running in parallel.",
+       "<b>Activation beats signups</b>, credit lines that sit unused help nobody; onboarding speed matters."],
+  fitFor:"Dealer networks, auto-marketplaces, inventory and credit tools, anyone who can bring qualified dealerships or help activate them.",
   source:"Forbes Nigeria",url:"https://forbes.ng/article/shekel-mobility-40-million-financing-car-dealers-nigeria-kenya"}
 ];
 /* ages are computed from each signal date, and anything older than
@@ -350,7 +350,7 @@ function signalCard(item){
   var locked=document.createElement("div"); locked.className="locked-row";
   locked.appendChild(lockSvg());
   var lt=document.createElement("span");
-  lt.innerHTML="<b style='color:#fff'>Person to reach — locked.</b> Named contact, exact role and opening line for paying clients only.";
+  lt.innerHTML="<b style='color:#fff'>Person to reach, locked.</b> Named contact, exact role and opening line for paying clients only.";
   locked.appendChild(lt); card.appendChild(locked);
   var foot=document.createElement("div"); foot.className="signal-foot";
   var open=document.createElement("button"); open.type="button"; open.className="signal-open";
@@ -389,7 +389,7 @@ window.__openSignal=function(slug){
   });
   document.getElementById("sdNeedsText").textContent=item.needs;
   document.getElementById("sdFitFor").textContent=item.fitFor;
-  document.title=item.company+" — Live Signal · Distribution Desk";
+  document.title=item.company+", Live Signal · Distribution Desk";
 };
 function heroSignalCard(item,duplicate){
   var card=document.createElement("article"); card.className="hero-signal";
@@ -422,7 +422,7 @@ function renderSignals(filter){
   var list=signalsFor(filter);
   if(!list.length){
     var empty=document.createElement("p"); empty.className="signals-empty";
-    empty.textContent="No fresh signals need "+filter+" right now. We check new signals daily — apply and we will work your market directly.";
+    empty.textContent="No fresh signals need "+filter+" right now. We check new signals daily, apply and we will work your market directly.";
     allSignals.appendChild(empty);
   }
   list.forEach(function(item){ allSignals.appendChild(signalCard(item)); });
@@ -462,37 +462,37 @@ var CASES={
  "b2b-saas-channels":{
   sector:"Case study · B2B SaaS · Business development & channels",
   title:"From a wide market to named channel conversations",
-  situation:"A strong product with too many routes to market — direct sales, channels and new segments all competing for one small team. The constraint was focus, not effort.",
+  situation:"A strong product with too many routes to market, direct sales, channels and new segments all competing for one small team. The constraint was focus, not effort.",
   work:"As BD and channels lead: chose one channel type first, built the target list from live signals, opened partner and channel conversations and ran follow-up until each account reached a clear yes, no, or next step.",
-  steps:["<b>One wedge first</b> — picked the single channel type most likely to pay, and parked the rest.",
-         "<b>Signal-led target list</b> — 10 companies checked daily for funding, expansion and leadership change, not a scraped list of thousands.",
-         "<b>Named conversations</b> — personalised outreach to the person who could say yes, approved before sending.",
-         "<b>Follow-up to a decision</b> — every account worked until yes, no, or a dated next step."],
+  steps:["<b>One wedge first</b>, picked the single channel type most likely to pay, and parked the rest.",
+         "<b>Signal-led target list</b>, 10 companies checked daily for funding, expansion and leadership change, not a scraped list of thousands.",
+         "<b>Named conversations</b>, personalised outreach to the person who could say yes, approved before sending.",
+         "<b>Follow-up to a decision</b>, every account worked until yes, no, or a dated next step."],
   proved:"A short, signal-led target list beats a long scraped one.",
-  meaning:"If your team is chasing every segment at once, the pilot starts by choosing one wedge and one buyer type — then works it daily for 45 days.",
+  meaning:"If your team is chasing every segment at once, the pilot starts by choosing one wedge and one buyer type, then works it daily for 45 days.",
   stats:["Team result · $1M+","1 wedge","10 signals / day"]},
  "fintech-trust":{
   sector:"Case study · FinTech · Go-to-market consulting",
   title:"Entering a market where trust is the product",
   situation:"A FinTech offer entering buyers who already had a provider. Every competitor claimed the same features, and switching felt risky.",
-  work:"As GTM consultant: defined one wedge segment, mapped live trigger signals — funding, expansion, leadership change, regulatory deadlines, mergers — wrote plain-language outreach and handled replies through to booked buyer calls.",
-  steps:["<b>One wedge segment</b> — the buyers with the sharpest pain, not the whole market.",
-         "<b>Five signals watched</b> — funding, expansion, new leaders, regulatory deadlines and mergers flagged who was ready now.",
-         "<b>Plain-language outreach</b> — simple English, one clear reason to talk, no feature dump.",
-         "<b>Replies handled to booked calls</b> — same-day follow-up until a call was on the calendar."],
+  work:"As GTM consultant: defined one wedge segment, mapped live trigger signals, funding, expansion, leadership change, regulatory deadlines, mergers, wrote plain-language outreach and handled replies through to booked buyer calls.",
+  steps:["<b>One wedge segment</b>, the buyers with the sharpest pain, not the whole market.",
+         "<b>Five signals watched</b>, funding, expansion, new leaders, regulatory deadlines and mergers flagged who was ready now.",
+         "<b>Plain-language outreach</b>, simple English, one clear reason to talk, no feature dump.",
+         "<b>Replies handled to booked calls</b>, same-day follow-up until a call was on the calendar."],
   proved:"In FinTech, timing and trust open doors that feature lists do not.",
-  meaning:"Breaking into a new market or displacing an incumbent? We lead with the signal that makes switching feel safe and timely — not with your feature list.",
+  meaning:"Breaking into a new market or displacing an incumbent? We lead with the signal that makes switching feel safe and timely, not with your feature list.",
   stats:["5 signals watched","1 wedge","10 signals / day"]},
  "founder-no-budget":{
   sector:"Case study · Founder-led · Outbound & market entry",
   title:"Building pipeline with no budget and no brand",
-  situation:"A founder-led product with no ad budget and no audience, needing real buyer conversations — not followers or vanity metrics.",
+  situation:"A founder-led product with no ad budget and no audience, needing real buyer conversations, not followers or vanity metrics.",
   work:"As founder and BD lead: daily signal research, LinkedIn and email outreach in simple English, disciplined follow-up, and a weekly evidence report on what the market actually said.",
-  steps:["<b>Daily signal research</b> — fresh triggers checked every morning before any message was written.",
-         "<b>Simple-English outreach</b> — short, personal, one ask: a 15-minute call.",
-         "<b>Disciplined follow-up</b> — no reply left to die; every thread worked to yes, no, or next step.",
-         "<b>Weekly evidence report</b> — what the market actually said, including the objections."],
-  proved:"The method itself — one wedge, live signals, plain messages, honest weekly reporting.",
+  steps:["<b>Daily signal research</b>, fresh triggers checked every morning before any message was written.",
+         "<b>Simple-English outreach</b>, short, personal, one ask: a 15-minute call.",
+         "<b>Disciplined follow-up</b>, no reply left to die; every thread worked to yes, no, or next step.",
+         "<b>Weekly evidence report</b>, what the market actually said, including the objections."],
+  proved:"The method itself, one wedge, live signals, plain messages, honest weekly reporting.",
   meaning:"No ad budget is not a blocker. The pilot runs the same lean, signal-led play for your product, buyers or new market.",
   stats:["$0 ad budget","10 signals / day","1 report / week"]}
 };
@@ -512,7 +512,7 @@ window.__openCase=function(slug){
     var span=document.createElement("span"); span.innerHTML=f;
     li.appendChild(span); ul.appendChild(li);
   });
-  document.title=c.title+" — Case Study · Distribution Desk";
+  document.title=c.title+", Case Study · Distribution Desk";
 };
 document.querySelectorAll("[data-case]").forEach(function(btn){
   btn.addEventListener("click",function(){ show("case-"+btn.getAttribute("data-case")); });
@@ -522,7 +522,7 @@ if(location.hash.indexOf("#case-")===0) window.__openCase(location.hash.slice(6)
 
 /* ---- fit check ---- */
 var fitQs=[
- {q:"Is what you built or sell ready to buy or sign up for today?",opts:[["Yes, live & priced",2],["Almost — weeks away",1],["Still an idea",0]]},
+ {q:"Is what you built or sell ready to buy or sign up for today?",opts:[["Yes, live & priced",2],["Almost, weeks away",1],["Still an idea",0]]},
  {q:"What is one customer or active user worth to you?",opts:[["₦500k+",2],["₦100k – ₦500k",1],["Under ₦100k",0]]},
  {q:"Who should buy or sign up?",opts:[["Businesses / decision-makers / teams",2],["Mix of business & individuals",1],["Only individuals, low price",0]]},
  {q:"Can you take calls, demos and new users this month?",opts:[["Yes, I will show up",2],["Maybe, time is tight",1],["No capacity right now",0]]}
@@ -550,10 +550,10 @@ function scoreFit(){
   var verdict=document.getElementById("fitVerdict"), text=document.getElementById("fitText");
   if(total>=7){ verdict.textContent="Strong fit. Book the call.";
     text.textContent="You have something sellable or sign-up-able, a customer or user worth chasing, and time to take calls and demos. That is exactly who the 45-day pilot was built for."; }
-  else if(total>=4){ verdict.textContent="Possible fit — talk to us first.";
+  else if(total>=4){ verdict.textContent="Possible fit, talk to us first.";
     text.textContent="Some pieces are in place, some are not. Book a call and we will tell you plainly what to fix before you spend anything."; }
   else { verdict.textContent="Not yet. Keep your money.";
-    text.textContent="Right now the pilot would waste your cash. Finish the product or offer, raise the customer value, or free up time for calls and onboarding — then come back."; }
+    text.textContent="Right now the pilot would waste your cash. Finish the product or offer, raise the customer value, or free up time for calls and onboarding, then come back."; }
   document.getElementById("fitResult").classList.add("show");
 }
 
@@ -582,8 +582,8 @@ function roiCalc(){
   document.getElementById("roiBreak").textContent=breakEven;
   document.getElementById("roiBreakLabel").textContent=(roiMode==="deals"?"customers":"active users")+" to break even";
   document.getElementById("roiSummary").textContent = revenue>=fee
-    ? "At these numbers, "+breakEven+" "+(roiMode==="deals"?"customers":"active users")+" cover the whole investment — everything after that is upside. Test it harder with a lower rate."
-    : "At these numbers the pilot does not pay back yet. Raise the value, the volume or the rate — or talk to us before you spend anything.";
+    ? "At these numbers, "+breakEven+" "+(roiMode==="deals"?"customers":"active users")+" cover the whole investment, everything after that is upside. Test it harder with a lower rate."
+    : "At these numbers the pilot does not pay back yet. Raise the value, the volume or the rate, or talk to us before you spend anything.";
 }
 [roiValue,roiVolume,roiRate,roiFee].forEach(function(el){ el.addEventListener("input",roiCalc); });
 document.querySelectorAll("[data-roi-mode]").forEach(function(btn){
@@ -610,17 +610,17 @@ roiCalc();
 
 /* ---- FAQ ---- */
 var faqs=[
- ["I built a SaaS / API / app. I need signups and users. Can you help?","Yes — that is the Product Signups pipeline. We find the teams and users with a reason to act now, run personalised outreach, book demos, and work signups and trials through to active, paying users."],
- ["Can you help us break into a new market?","Yes. New country, new segment or new vertical: we map who should buy or sign up there first, find local partners and channels, sharpen the message for that market, and open the first buyer and user conversations. Nigerian product going abroad, or outside product entering Nigeria — both fit."],
- ["What exactly am I buying?","Thirty qualified calls or demos in 45 days with decision-makers and product users who fit your buyer or user profile and have the problem you solve — plus closing and activation support, the target list, scripts, daily outreach, reminders, briefs and a Friday report every week."],
- ["Will you really close 60% of the calls?","About 60% is our closing target — roughly 18 of 30 calls — worked and reported weekly. It is reachable because buyers are qualified hard before booking and we stay in the deal after the call. It is a target, not a guarantee of sales or revenue."],
- ["Why won’t you partner with us and earn commission?","We don’t do partnerships or commission at all — fixed-fee pilot only. Commission gives us no control over your product, price or close, shifts all upfront risk onto us, and pushes overselling. A paid pilot aligns both sides, and you keep 100% of your revenue."],
- ["Do you guarantee sales?","No — be careful with anyone who does. We guarantee the 30 qualified calls, and keep working free past day 45 until they are delivered. Whether buyers buy depends on your offer, price and delivery."],
- ["How much does it cost?","₦300,000 flat for the 45-day pilot — ₦150,000 to start, ₦150,000 only after your first 10 qualified calls. That works out to ₦10,000 per qualified call. No commission, no percentage of revenue, ever."],
- ["How do I pay?","Pay ₦150,000 to start from the pricing page — slots are limited to 3 businesses at a time. The second ₦150,000 is due only after your first 10 qualified calls are delivered. Need something different from the pilot listed? Book a call from the pricing page instead."],
- ["My product sells for a small amount. Is one signal worth it?","One signal is not one small sale. It opens the door into a company: sell the first entry, then expand — more usage, more teams, renewal, a bigger plan, and a way into that market. Thirty calls means thirty doors opened, not thirty one-time sales."],
+ ["I built a SaaS / API / app. I need signups and users. Can you help?","Yes, that is the Product Signups pipeline. We find the teams and users with a reason to act now, run personalised outreach, book demos, and work signups and trials through to active, paying users."],
+ ["Can you help us break into a new market?","Yes. New country, new segment or new vertical: we map who should buy or sign up there first, find local partners and channels, sharpen the message for that market, and open the first buyer and user conversations. Nigerian product going abroad, or outside product entering Nigeria, both fit."],
+ ["What exactly am I buying?","Thirty qualified calls or demos in 45 days with decision-makers and product users who fit your buyer or user profile and have the problem you solve, plus closing and activation support, the target list, scripts, daily outreach, reminders, briefs and a Friday report every week."],
+ ["Will you really close 60% of the calls?","About 60% is our closing target, roughly 18 of 30 calls, worked and reported weekly. It is reachable because buyers are qualified hard before booking and we stay in the deal after the call. It is a target, not a guarantee of sales or revenue."],
+ ["Why won’t you partner with us and earn commission?","We don’t do partnerships or commission at all, fixed-fee pilot only. Commission gives us no control over your product, price or close, shifts all upfront risk onto us, and pushes overselling. A paid pilot aligns both sides, and you keep 100% of your revenue."],
+ ["Do you guarantee sales?","No, be careful with anyone who does. We guarantee the 30 qualified calls, and keep working free past day 45 until they are delivered. Whether buyers buy depends on your offer, price and delivery."],
+ ["How much does it cost?","₦300,000 flat for the 45-day pilot, ₦150,000 to start, ₦150,000 only after your first 10 qualified calls. That works out to ₦10,000 per qualified call. No commission, no percentage of revenue, ever."],
+ ["How do I pay?","Pay ₦150,000 to start from the pricing page, slots are limited to 3 businesses at a time. The second ₦150,000 is due only after your first 10 qualified calls are delivered. Need something different from the pilot listed? Book a call from the pricing page instead."],
+ ["My product sells for a small amount. Is one signal worth it?","One signal is not one small sale. It opens the door into a company: sell the first entry, then expand, more usage, more teams, renewal, a bigger plan, and a way into that market. Thirty calls means thirty doors opened, not thirty one-time sales."],
  ["Do I have to buy all three pipelines?","No. Each pipeline stands on its own. Builders usually start with Product Signups, B2B teams with B2B Buyers, and either can add AI agents once the pipeline is moving."],
- ["What do you need from me?","One working session in week 1, approval of messages before they send, and your presence on the calls we book — about 30 minutes a call, plus a short Friday review. After a call, we bring you the proposed close for your approval; once you approve it, you send the buyer your invoice or payment link, and we chase follow-up until it is paid or activated."],
+ ["What do you need from me?","One working session in week 1, approval of messages before they send, and your presence on the calls we book, about 30 minutes a call, plus a short Friday review. After a call, we bring you the proposed close for your approval; once you approve it, you send the buyer your invoice or payment link, and we chase follow-up until it is paid or activated."],
  ["What happens after the 45 days?","You keep the list, scripts, pipeline report and every open conversation. Then extend month to month at a fixed fee, run it yourself, or stop. No lock-in either way."]
 ];
 var faqList=document.getElementById("faqList");
@@ -669,7 +669,7 @@ document.getElementById("applyForm").addEventListener("submit",function(e){
   var prev=document.getElementById("msgPreview");
   prev.textContent=msg; prev.classList.add("show");
   var inbox=["jibowrites","gmail.com"].join("@");
-  var subject="Pilot application — "+biz+" ("+name+")";
+  var subject="Pilot application, "+biz+" ("+name+")";
   var mailto="mailto:"+inbox+"?subject="+encodeURIComponent(subject)+"&body="+encodeURIComponent(msg);
   var sendLink=document.getElementById("sendLink");
   sendLink.href=mailto;
@@ -679,10 +679,10 @@ document.getElementById("applyForm").addEventListener("submit",function(e){
   copyBtn.onclick=function(){
     function done(){ showToast("Copied. Paste it into an email to us, or bring it to your booked call."); }
     if(navigator.clipboard&&navigator.clipboard.writeText){
-      navigator.clipboard.writeText(msg).then(done,function(){ showToast("Copy failed — select the message above and copy it manually, or tap Send application again."); });
+      navigator.clipboard.writeText(msg).then(done,function(){ showToast("Copy failed, select the message above and copy it manually, or tap Send application again."); });
     } else { showToast("Select the message above and copy it manually, or tap Send application again."); }
   };
-  showToast("Your email app should open with your application filled in — press Send there and it lands in our inbox. If it didn’t open, tap the button above, or copy the message below.");
+  showToast("Your email app should open with your application filled in, press Send there and it lands in our inbox. If it didn’t open, tap the button above, or copy the message below.");
   sendLink.click();
 });
 })();
