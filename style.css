@@ -57,8 +57,11 @@ header{position:sticky;top:0;z-index:60;background:rgba(6,6,6,.9);backdrop-filte
 /* hero — headline first, then live signals, actions and proof */
 .hero{border-bottom:1px solid var(--line);background:var(--bg)}
 .hero-inner{padding-top:clamp(44px,6vw,76px);padding-bottom:clamp(44px,6vw,68px)}
-.hero h1{font-size:clamp(44px,5.6vw,76px);max-width:1100px}
-.hero-sub{color:var(--muted);font-size:clamp(16.5px,1.6vw,19.5px);line-height:1.6;max-width:720px;margin-top:22px}
+.hero h1{font-size:clamp(42px,5.6vw,76px);max-width:980px;margin-top:20px;text-shadow:0 2px 24px rgba(255,122,26,.14),0 1px 0 rgba(255,255,255,.06)}
+.hero-sub{color:var(--muted);font-size:clamp(17px,1.7vw,20px);line-height:1.62;max-width:680px;margin-top:24px}
+.hero-door{max-width:680px;margin-top:26px;padding:18px 20px;border:1px solid var(--line2);border-left:3px solid var(--orange);background:linear-gradient(135deg,rgba(255,122,26,.10),rgba(46,230,184,.05) 60%,transparent);box-shadow:0 18px 44px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.02) inset,0 8px 32px rgba(255,122,26,.08);color:#cfcfd4;font-size:16.5px;line-height:1.62}
+.hero-door b{color:#fff}
+.hero-door span{color:var(--orange2);font-weight:600;white-space:nowrap}
 .hero-signals{margin-top:clamp(36px,5vw,52px)}
 .hero-signals-head{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:16px}
 .hero-signals-head p{font-family:var(--mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#d8d8dc}
