@@ -51,7 +51,8 @@ var titles={
   faq:"FAQ | Distribution Desk",
   apply:"Apply | Distribution Desk",
   terms:"Terms | Distribution Desk",
-  privacy:"Privacy | Distribution Desk"
+  privacy:"Privacy | Distribution Desk",
+  welcome:"Welcome | Distribution Desk"
 };
 /* ---- back / forward: every history entry remembers where you left it,
    so Back (phone or browser) returns to the exact spot on the homepage
