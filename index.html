@@ -801,24 +801,15 @@
     </div>
     <div class="cases-head"><p class="eyebrow"><span class="sq"></span>Start work</p><h3>Tell us what you sell. <span class="grey">We start from there.</span></h3></div>
     <form id="welcomeForm" class="grid2">
-      <label>Payment reference or email used to pay<input name="payment" required></label><label>Company<input name="company" required></label>
-      <label>Product link<input name="product" required></label>
+      <label>Payment reference or email used to pay<input name="payment" required></label>
+      <label>Company name<input name="company" required></label>
       <label>What you sell<textarea name="sell" required></textarea></label>
-      <label>Price<input name="price" required></label>
-      <label>Current users or customers<input name="users"></label>
-      <label>Target users or buyers to close<input name="target"></label>
-      <label>Ideal buyer<input name="buyer"></label>
-      <label>Invoice or signup link<input name="invoice"></label>
       <button class="btn" type="submit">Send on WhatsApp</button>
     </form>
-    <script>document.getElementById('welcomeForm').addEventListener('submit',function(e){e.preventDefault();var f=new FormData(e.target);var body='Payment reference/email: '+f.get('payment')+'\nCompany: '+f.get('company')+'
-Product: '+f.get('product')+'
-What we sell: '+f.get('sell')+'
-Price: '+f.get('price')+'
-Current users: '+f.get('users')+'
-Target to close: '+f.get('target')+'
-Ideal buyer: '+f.get('buyer')+'
-Invoice/signup link: '+f.get('invoice');location.href='https://wa.me/2347018150808?text='+encodeURIComponent('Hello Distribution Desk, I just paid for founding pilot.\n'+body);});</script>
+    <script>document.getElementById('welcomeForm').addEventListener('submit',function(e){e.preventDefault();var f=new FormData(e.target);var body='Payment reference/email: '+f.get('payment')+'
+Company: '+f.get('company')+'
+What we sell: '+f.get('sell');window.location.href='https://wa.me/2347018150808?text='+encodeURIComponent('Hello Distribution Desk, I just paid for founding pilot.
+'+body);});</script>
     <p class="lede">Questions: hello@distributiondesk.live</p>
   </div>
 </div>
