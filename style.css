@@ -59,7 +59,7 @@ header{position:sticky;top:0;z-index:60;background:rgba(6,6,6,.9);backdrop-filte
 /* hero: headline first, then live signals, actions and proof */
 .hero{border-bottom:1px solid var(--line);background:var(--bg)}
 .hero-inner{padding-top:clamp(56px,7vw,92px);padding-bottom:clamp(40px,5vw,60px);text-align:center}
-.hero h1{font-size:clamp(17px,4.35vw,64px);max-width:none;margin:20px auto 0;white-space:nowrap;font-weight:700;letter-spacing:-.045em;text-shadow:0 2px 24px rgba(255,122,26,.14),0 1px 0 rgba(255,255,255,.06)}
+.hero h1{font-size:clamp(34px,5vw,68px);max-width:900px;margin:20px auto 0;white-space:normal;line-height:1.05;font-weight:700;letter-spacing:-.045em;text-shadow:0 2px 24px rgba(255,122,26,.14),0 1px 0 rgba(255,255,255,.06)}
 .hero-sub{color:var(--muted);font-size:clamp(17px,1.7vw,20px);line-height:1.62;max-width:680px;margin:24px auto 0}
 .hero .cta-row{justify-content:center}
 .hero .proof-line{justify-content:center;border-top:0;padding-top:0}
@@ -410,3 +410,5 @@ footer a.brand{display:flex;color:var(--text);padding:0}
 @media(max-width:900px){.detail-grid{grid-template-columns:1fr}}
 @media(max-width:620px){.desk-rows a{grid-template-columns:42px 1fr auto;gap:12px}.roi-out{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){.live-dot{animation:none}}
+
+.hero-calendar{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:26px auto 0;max-width:760px}.hero-calendar span{border:1px solid var(--line2);border-left:3px solid var(--orange);background:var(--panel);color:#fff;padding:12px 16px;border-radius:999px;font-size:14px;font-weight:600;animation:hero-pop 2.4s ease-in-out infinite}.hero-calendar span:nth-child(2){animation-delay:.4s}.hero-calendar span:nth-child(3){animation-delay:.8s}.hero-calendar span:nth-child(4){animation-delay:1.2s;color:var(--orange2)}@keyframes hero-pop{0%,100%{transform:translateY(0);opacity:.75}50%{transform:translateY(-6px);opacity:1}}
