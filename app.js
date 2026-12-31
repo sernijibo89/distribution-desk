@@ -99,7 +99,7 @@ function show(name, push, entry){
   if(name==="apply") view="contact";
   if(name==="contact"){ route="apply"; view="contact"; }
   if(name==="marketplaces"){ route="signups"; view="signups"; }
-  if(name==="dashboard" || name==="portal"){ route="after-signup"; view="after-signup"; }
+  if(name==="dashboard" || name==="portal" || name==="after-signup"){ route="welcome"; view="welcome"; }
   if(!views[view]){ route="home"; view="home"; }
   Object.keys(views).forEach(function(k){ views[k].classList.toggle("active", k === view); });
   document.querySelectorAll("[data-route]").forEach(function(a){
