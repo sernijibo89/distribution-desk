@@ -803,16 +803,7 @@
       <div class="cell"><h3>Balance</h3><p>Second half is due after first 10 qualified calls are delivered.</p></div>
     </div>
     <div class="cases-head"><p class="eyebrow"><span class="sq"></span>Start work</p><h3>Tell us what you sell. <span class="grey">We start from there.</span></h3></div>
-    <form id="welcomeForm" class="grid2">
-      <label>Email used to pay<input name="payment" required></label>
-      <label>Company name<input name="company" required></label>
-      <label>What you sell<textarea name="sell" required></textarea></label>
-      <button class="btn" type="submit">Send intake by email</button>
-    </form>
-    <script>document.getElementById('welcomeForm').addEventListener('submit',function(e){e.preventDefault();var f=new FormData(e.target);var body='Email used to pay: '+f.get('payment')+'
-Company: '+f.get('company')+'
-What we sell: '+f.get('sell');window.location.href='https://wa.me/2347018150808?text='+encodeURIComponent('Hello Distribution Desk, I just paid for founding pilot.
-'+body);});</script>
+    <p><a class="btn" href="mailto:hello@distributiondesk.live?subject=I%20have%20made%20payment%20for%20the%20pilot&body=Hello%20Distribution%20Desk%2C%0A%0AI%20just%20made%20payment%20for%20the%20pilot.%20Kindly%20confirm%20and%20let%20me%20know%20next%20steps%20to%20start.%0A%0ACompany%3A%0AWhat%20we%20sell%3A%0AEmail%20used%20to%20pay%3A">Email us to confirm payment</a></p>
     <p class="lede">Questions: hello@distributiondesk.live</p>
   </div>
 </div>
