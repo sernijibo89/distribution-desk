@@ -789,9 +789,9 @@
   <div class="wrap sec">
     <p class="eyebrow"><span class="sq"></span>Payment received · Distribution Desk pilot</p>
     <h2>Welcome. <span class="grey">Your pilot is starting.</span></h2>
-    <p class="lede">Thank you. Add payment reference or email used to pay. We verify payment before kickoff. Here is what happens next.</p>
+    <p class="lede">Thank you. Add email used to pay. We verify payment before kickoff. Here is what happens next.</p>
     <div class="three">
-      <div class="cell"><p class="n">01</p><h3>Email payment proof</h3><p>Email us payment reference. We verify, then agree kickoff call, buyer or user type, offer, price, signup definition, and qualified call.</p><p><a class="btn" href="mailto:hello@distributiondesk.live?subject=I%20have%20made%20payment%20for%20the%20pilot">Email us: I have made payment</a></p></div>
+      <div class="cell"><p class="n">01</p><h3>Email payment proof</h3><p>Email us email used to pay. We verify, then agree kickoff call, buyer or user type, offer, price, signup definition, and qualified call.</p><p><a class="btn" href="mailto:hello@distributiondesk.live?subject=I%20have%20made%20payment%20for%20the%20pilot">Email us: I have made payment</a></p></div>
       <div class="cell"><p class="n">02</p><h3>Send basics</h3><p>Fill form below and send on WhatsApp with product link, pricing, ideal buyer, current users, target, and invoice or signup link.</p></div>
       <div class="cell"><p class="n">03</p><h3>Week 1 map</h3><p>We build buyer and user map, live signal list, message angles, and first outreach plan. Outreach starts after map.</p></div>
     </div>
@@ -804,12 +804,12 @@
     </div>
     <div class="cases-head"><p class="eyebrow"><span class="sq"></span>Start work</p><h3>Tell us what you sell. <span class="grey">We start from there.</span></h3></div>
     <form id="welcomeForm" class="grid2">
-      <label>Payment reference or email used to pay<input name="payment" required></label>
+      <label>Email used to pay<input name="payment" required></label>
       <label>Company name<input name="company" required></label>
       <label>What you sell<textarea name="sell" required></textarea></label>
       <button class="btn" type="submit">Send intake by email</button>
     </form>
-    <script>document.getElementById('welcomeForm').addEventListener('submit',function(e){e.preventDefault();var f=new FormData(e.target);var body='Payment reference/email: '+f.get('payment')+'
+    <script>document.getElementById('welcomeForm').addEventListener('submit',function(e){e.preventDefault();var f=new FormData(e.target);var body='Email used to pay: '+f.get('payment')+'
 Company: '+f.get('company')+'
 What we sell: '+f.get('sell');window.location.href='https://wa.me/2347018150808?text='+encodeURIComponent('Hello Distribution Desk, I just paid for founding pilot.
 '+body);});</script>
