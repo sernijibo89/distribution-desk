@@ -595,12 +595,12 @@ document.querySelectorAll("[data-roi-mode]").forEach(function(btn){
       document.getElementById("roiValueLabel").textContent="Value per active user";
       document.getElementById("roiVolumeLabel").textContent="Signups / trials worked";
       document.getElementById("roiRateLabel").textContent="Activation rate";
-      roiVolume.value=120; roiRate.value=25;
+      roiValue.min=7500; roiValue.max=500000; roiValue.step=2500; roiValue.value=7500; roiVolume.value=120; roiRate.value=25;
     } else {
       document.getElementById("roiValueLabel").textContent="Average deal value";
       document.getElementById("roiVolumeLabel").textContent="Qualified calls in the pilot";
       document.getElementById("roiRateLabel").textContent="Close rate";
-      roiVolume.value=30; roiRate.value=60;
+      roiValue.min=50000; roiValue.max=5000000; roiValue.step=50000; roiValue.value=500000; roiVolume.value=30; roiRate.value=60;
     }
     roiCalc();
   });
