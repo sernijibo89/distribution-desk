@@ -44,6 +44,7 @@ var titles={
   signals:"Live Signals | Distribution Desk",
   "after-signup":"What You Get After You Sign Up | Distribution Desk",
   roi:"ROI Calculator | Distribution Desk",
+  "ai-search":"AI Search Check | Distribution Desk",
   pricing:"Pricing | Distribution Desk",
   fit:"Fit check | Distribution Desk",
   commission:"Why not commission | Distribution Desk",
